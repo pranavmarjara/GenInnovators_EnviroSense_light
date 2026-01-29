@@ -141,15 +141,15 @@ export default function Dashboard() {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
                 <div className="space-y-1">
                   <p className="text-xs text-white/40 uppercase tracking-wider font-bold">Air Quality Index</p>
-                  <p className="text-3xl font-display font-bold text-solar-glow">75 <span className="text-sm text-white/60">Moderate</span></p>
+                  <p className="text-3xl font-display font-bold text-solar-glow">42 <span className="text-sm text-white/60">Good</span></p>
                 </div>
                 <div className="space-y-1">
-                  <p className="text-xs text-white/40 uppercase tracking-wider font-bold">Estimated CO₂ Offset</p>
-                  <p className="text-3xl font-display font-bold text-white">1.2 <span className="text-sm text-white/60">tons/year</span></p>
+                  <p className="text-xs text-white/40 uppercase tracking-wider font-bold">Estimated CO₂</p>
+                  <p className="text-3xl font-display font-bold text-white">412 <span className="text-sm text-white/60">ppm</span></p>
                 </div>
                 <div className="space-y-1">
                   <p className="text-xs text-white/40 uppercase tracking-wider font-bold">Local Humidity</p>
-                  <p className="text-3xl font-display font-bold text-white">65%</p>
+                  <p className="text-3xl font-display font-bold text-white">49%</p>
                 </div>
               </div>
               <div className="flex items-center gap-3 pt-6 border-t border-white/5">
