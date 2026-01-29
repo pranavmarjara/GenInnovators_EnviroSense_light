@@ -5,6 +5,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { useGarden } from "@/hooks/use-garden";
 import { useMemo } from "react";
+import forestImg from "@assets/681b154ea1cfb4dd2891b723_tmpr49wx9_r_1769716033818.jpeg";
 
 const DAILY_TIPS = [
   "Switching off unused lights can reduce household electricity use by up to 10%.",
@@ -59,29 +60,15 @@ export default function Dashboard() {
     <div className="w-full h-full space-y-12 pb-12 relative min-h-screen">
       {/* Nature-inspired Atmospheric Background */}
       <div className="fixed inset-0 z-0 overflow-hidden pointer-events-none">
-        {/* Base Gradient Layer */}
-        <div className="absolute inset-0 bg-gradient-to-b from-[#0a1a14] via-[#0d261d] to-[#0a1a14]" />
+        {/* Base Forest Image Layer */}
+        <div 
+          className="absolute inset-0 bg-cover bg-center"
+          style={{ backgroundImage: `url(${forestImg})` }}
+        />
+        {/* Dark Wash for Readability */}
+        <div className="absolute inset-0 bg-black/60" />
+        <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/40" />
         
-        {/* Mountain/Forest Silhouettes using SVG and Gradients */}
-        <div className="absolute inset-0 opacity-30">
-          <svg viewBox="0 0 1000 1000" preserveAspectRatio="none" className="w-full h-full">
-            <defs>
-              <linearGradient id="mt-grad-1" x1="0%" y1="0%" x2="0%" y2="100%">
-                <stop offset="0%" stopColor="#1a3a2e" stopOpacity="0" />
-                <stop offset="100%" stopColor="#0a1a14" stopOpacity="1" />
-              </linearGradient>
-              <linearGradient id="mt-grad-2" x1="0%" y1="0%" x2="0%" y2="100%">
-                <stop offset="0%" stopColor="#2d5a45" stopOpacity="0" />
-                <stop offset="100%" stopColor="#0d261d" stopOpacity="0.8" />
-              </linearGradient>
-            </defs>
-            {/* Distant Mountains */}
-            <path d="M0,600 Q250,450 500,600 T1000,600 V1000 H0 Z" fill="url(#mt-grad-1)" />
-            {/* Midrange Peaks */}
-            <path d="M0,750 Q200,600 400,750 T800,700 T1000,800 V1000 H0 Z" fill="url(#mt-grad-2)" />
-          </svg>
-        </div>
-
         {/* Subtle Fog/Mist Animation Layers */}
         <div className="absolute inset-0 pointer-events-none overflow-hidden">
           <motion.div 
