@@ -58,50 +58,6 @@ export default function Dashboard() {
 
   return (
     <div className="w-full h-full space-y-12 pb-12 relative min-h-screen">
-      {/* Nature-inspired Atmospheric Background */}
-      <div className="fixed inset-0 z-0 overflow-hidden pointer-events-none">
-        {/* Base Forest Image Layer */}
-        <div 
-          className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${forestImg})` }}
-        />
-        {/* Dark Wash for Readability */}
-        <div className="absolute inset-0 bg-black/60" />
-        <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/40" />
-        
-        {/* Subtle Fog/Mist Animation Layers */}
-        <div className="absolute inset-0 pointer-events-none overflow-hidden">
-          <motion.div 
-            animate={{ 
-              x: [-100, 100],
-              opacity: [0.1, 0.2, 0.1]
-            }}
-            transition={{ 
-              duration: 20, 
-              repeat: Infinity, 
-              ease: "linear" 
-            }}
-            className="absolute top-1/4 -left-1/4 w-[150%] h-1/2 bg-gradient-to-r from-transparent via-white/5 to-transparent blur-[100px]"
-          />
-          <motion.div 
-            animate={{ 
-              x: [100, -100],
-              opacity: [0.05, 0.15, 0.05]
-            }}
-            transition={{ 
-              duration: 25, 
-              repeat: Infinity, 
-              ease: "linear" 
-            }}
-            className="absolute bottom-1/4 -right-1/4 w-[150%] h-1/2 bg-gradient-to-r from-transparent via-white/5 to-transparent blur-[120px]"
-          />
-        </div>
-
-        {/* Dark Overlays for Readability */}
-        <div className="absolute inset-0 bg-black/40" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0a1a14] via-transparent to-transparent" />
-      </div>
-
       <div className="relative z-10 space-y-12">
         {/* Dashboard Header */}
         <header>

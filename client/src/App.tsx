@@ -15,6 +15,7 @@ import SolarCalculator from "@/pages/SolarCalculator";
 import GreenCredits from "@/pages/GreenCredits";
 import NotFound from "@/pages/NotFound";
 import { GardenProvider } from "@/hooks/use-garden";
+import forestImg from "@assets/681b154ea1cfb4dd2891b723_tmpr49wx9_r_1769716033818.jpeg";
 
 function Router() {
   return (
@@ -50,7 +51,19 @@ export default function App() {
       <TooltipProvider>
         <GardenProvider>
           <SidebarProvider>
-            <div className="flex min-h-screen bg-[#0a1a14] text-white font-body selection:bg-primary/20 overflow-x-hidden relative">
+            <div className="flex min-h-screen bg-black text-white font-body selection:bg-primary/20 overflow-x-hidden relative">
+              {/* Global Background Layer */}
+              <div 
+                className="fixed inset-0 z-0 overflow-hidden pointer-events-none"
+              >
+                <div 
+                  className="absolute inset-0 bg-cover bg-center"
+                  style={{ backgroundImage: `url(${forestImg})` }}
+                />
+                <div className="absolute inset-0 bg-black/60" />
+                <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/40" />
+              </div>
+              
               <FloatingAqiWidget />
               <Sidebar />
               <MainContent />
