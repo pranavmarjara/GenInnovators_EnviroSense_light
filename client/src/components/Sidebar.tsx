@@ -93,8 +93,8 @@ export function Sidebar() {
           onClick={() => setCollapsed(!collapsed)}
           data-testid="button-toggle-sidebar"
         >
-          <div className="bg-solar-glow/20 p-2 rounded-xl hover:bg-solar-glow/30 transition-colors shadow-[0_0_15px_rgba(251,191,36,0.2)]">
-            <Leaf className="w-6 h-6 text-solar-glow" />
+          <div className="bg-solar-glow/20 p-0 rounded-xl hover:bg-solar-glow/30 transition-colors shadow-[0_0_15px_rgba(251,191,36,0.2)] overflow-hidden w-10 h-10 flex items-center justify-center">
+            <img src="/logo.jpg" alt="Gen Innovators Logo" className="w-full h-full object-cover" />
           </div>
           {!isCollapsed && (
             <span className="text-xl font-display font-bold text-white tracking-tight solar-glow-text">EnviroSense</span>
